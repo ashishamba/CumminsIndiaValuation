@@ -1,7 +1,6 @@
 # Cummins India Ltd (NSE: CUMMINSIND) | Comprehensive Equity Valuation
 
 An intrinsic and relative valuation of Cummins India Ltd, built in Excel from public filings and market data.
-Prepared as coursework for Business Valuation (Year III, Semester V), BCom Professional Accounting, Shiv Nadar University Chennai.
 
 **Download:** [`CumminsIndiaValuationAshish.xlsx`](./CumminsIndiaValuationAshish.xlsx)
 **Author:** Ashish Ambashankar | [LinkedIn](https://www.linkedin.com/in/ashishamba)
