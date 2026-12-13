@@ -4,7 +4,7 @@ An intrinsic and relative valuation of Cummins India Ltd, built in Excel from pu
 
 **Download:** [`CumminsIndiaValuationAshish.xlsx`](./CumminsIndiaValuationAshish.xlsx)
 **Author:** Ashish Ambashankar | [LinkedIn](https://www.linkedin.com/in/ashishamba)
-**Price reference:** CMP of Rs. 4,251 as of 13th December 2026
+**Price reference:** CMP of Rs. 4,251 as of 11th December 2026
 **Verdict:** Sell. Probability-weighted fair value of Rs. 2,544, implying 40.1% downside.
 
 ---
